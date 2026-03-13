@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Color Palette from Image */
+  --espresso: #542916;
+  --eau-trouble: #b79858;
+  --terre-cuite: #a13a1e;
+  --bleu-porcelaine: #88b8ce;
+  --nuage-de-lait: #fefaf0;
+  --miel-dore: #f1c166;
+
+  /* Semantic Colors */
+  --bg-primary: var(--nuage-de-lait);
+  --text-primary: var(--espresso);
+  --text-secondary: #6b7280;
+  --accent-primary: var(--terre-cuite);
+  --accent-secondary: var(--bleu-porcelaine);
+  
+  /* Typography */
+  --font-main: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--espresso);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  font-family: var(--font-heading);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-color: #8a301a;
+}
