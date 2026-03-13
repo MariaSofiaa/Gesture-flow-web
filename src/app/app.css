@@ -21,12 +21,12 @@
   gap: 0.5rem;
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--espresso);
+  color: var(--periwinkle-dark);
   font-family: var(--font-heading);
 }
 
 .logo-text span {
-  color: var(--terre-cuite);
+  color: var(--periwinkle-1);
 }
 
 .nav-links {
@@ -37,21 +37,23 @@
 
 .nav-links a {
   text-decoration: none;
-  color: var(--espresso);
+  color: var(--text-primary);
   font-weight: 500;
   transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: var(--terre-cuite);
+  color: var(--periwinkle-1);
 }
 
 /* Hero Section */
 .hero {
   padding: 10rem 0 5rem;
-  background-color: var(--nuage-de-lait);
+  background-color: var(--white);
   position: relative;
   overflow: hidden;
+  background-image: radial-gradient(circle at 0% 0%, rgba(138, 156, 234, 0.1) 0%, transparent 40%),
+                    radial-gradient(circle at 100% 100%, rgba(160, 238, 221, 0.1) 0%, transparent 40%);
 }
 
 .hero-grid {
@@ -68,19 +70,19 @@
 }
 
 .hero-text h1 span {
-  color: var(--terre-cuite);
+  color: var(--periwinkle-1);
 }
 
 .hero-text p {
   font-size: 1.25rem;
-  color: #5a5a5a;
+  color: var(--text-secondary);
   margin-bottom: 2.5rem;
   max-width: 500px;
 }
 
 .badge {
-  background-color: var(--miel-dore);
-  color: var(--espresso);
+  background-color: rgba(138, 156, 234, 0.1);
+  color: var(--periwinkle-dark);
   padding: 0.5rem 1rem;
   border-radius: 20px;
   font-size: 0.9rem;
@@ -100,17 +102,17 @@
 
 .btn-secondary {
   background-color: transparent;
-  color: var(--espresso);
+  color: var(--periwinkle-dark);
   padding: 1rem 2.5rem;
   border-radius: 50px;
-  border: 2px solid var(--espresso);
+  border: 2px solid var(--periwinkle-1);
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .btn-secondary:hover {
-  background-color: var(--espresso);
+  background-color: var(--periwinkle-1);
   color: white;
 }
 
@@ -122,7 +124,7 @@
   position: relative;
   border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 25px 50px -12px rgba(84, 41, 22, 0.25);
+  box-shadow: 0 25px 50px -12px rgba(138, 156, 234, 0.2);
 }
 
 .image-wrapper img {
@@ -139,7 +141,7 @@
 /* Features Section */
 .features {
   padding: 8rem 0;
-  background-color: white;
+  background-color: var(--off-white);
 }
 
 .section-header {
@@ -152,7 +154,7 @@
 }
 
 .section-header h2 span {
-  color: var(--terre-cuite);
+  color: var(--periwinkle-1);
 }
 
 .feature-grid {
@@ -163,14 +165,16 @@
 
 .feature-card {
   padding: 3rem 2rem;
-  background-color: var(--nuage-de-lait);
+  background-color: var(--white);
   border-radius: 24px;
   text-align: center;
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 
 .feature-card:hover {
   transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(138, 156, 234, 0.1);
 }
 
 .feature-icon {
@@ -186,7 +190,7 @@
 /* About Section */
 .about {
   padding: 8rem 0;
-  background-color: var(--bleu-porcelaine);
+  background-color: var(--periwinkle-1);
   color: white;
 }
 
@@ -197,7 +201,7 @@
 }
 
 .about h2 span {
-  color: var(--miel-dore);
+  color: var(--periwinkle-4);
 }
 
 .about-list {
@@ -214,15 +218,15 @@
 }
 
 .about-list li span {
-  color: var(--miel-dore);
+  color: var(--periwinkle-4);
   font-weight: bold;
 }
 
 /* Footer */
 .footer {
   padding: 4rem 0;
-  background-color: var(--espresso);
-  color: var(--nuage-de-lait);
+  background-color: var(--periwinkle-dark);
+  color: white;
   text-align: center;
 }
 

@@ -1,20 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
 
 :root {
-  /* Color Palette from Image */
-  --espresso: #542916;
-  --eau-trouble: #b79858;
-  --terre-cuite: #a13a1e;
-  --bleu-porcelaine: #88b8ce;
-  --nuage-de-lait: #fefaf0;
-  --miel-dore: #f1c166;
+  /* Color Palette - Periwinkle Theme */
+  --periwinkle-1: #8A9CEA;
+  --periwinkle-2: #A2B9EE;
+  --periwinkle-3: #A1DCEE;
+  --periwinkle-4: #A0EEDD;
+  --periwinkle-dark: #5a67b2;
+  --white: #ffffff;
+  --off-white: #f8fafc;
 
   /* Semantic Colors */
-  --bg-primary: var(--nuage-de-lait);
-  --text-primary: var(--espresso);
-  --text-secondary: #6b7280;
-  --accent-primary: var(--terre-cuite);
-  --accent-secondary: var(--bleu-porcelaine);
+  --bg-primary: var(--off-white);
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --accent-primary: var(--periwinkle-1);
+  --accent-secondary: var(--periwinkle-3);
+  --accent-dark: var(--periwinkle-dark);
   
   /* Typography */
   --font-main: 'Inter', sans-serif;
